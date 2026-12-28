@@ -6,7 +6,7 @@ Live store: https://global-token-verdict.jinboh68.workers.dev/
 MCP endpoint: `https://global-token-verdict.jinboh68.workers.dev/mcp` (Streamable HTTP)
 
 We sell **verdicts and scores**, never raw quotes: token risk gates before you
-buy, CEX anomaly scores, Hong Kong CCASS custody changes, near-expiry US
+buy, CEX anomaly scores, near-expiry US
 options candidates, post-close A-share formula scores — plus a gift-card shelf
 (opening soon). Every answer is structured JSON. Empty means no qualifying
 signal; we never fabricate one.
@@ -33,7 +33,7 @@ claude mcp add --transport http global-token-verdict https://global-token-verdic
 ```
 
 Tools mirror the 11 paid endpoints (`crypto_token_risk`, `crypto_anomaly`,
-`crypto_listings`, `crypto_polymarket`, `crypto_history`, `hk_ccass`,
+`crypto_listings`, `crypto_polymarket`, `crypto_history`, 
 `hk_penny_anomaly`, `us_options_expiry`, `us_direction`, `cn_scores`,
 `cn_final_screen`) plus `free_preview`. Call a tool unpaid to get the free
 preview plus a ready-to-pay x402 quote; retry the same `tools/call` with a
@@ -50,7 +50,6 @@ Server card: https://global-token-verdict.jinboh68.workers.dev/.well-known/mcp/s
 | `GET /v1/crypto/listings` | lite $0.005 · standard $0.02 · deep $0.05 | as detected | New spot/perp listings on 6 exchanges, risk-scored |
 | `GET /v1/crypto/polymarket-smart-money` | $0.10 | 15 min | Paper-ledger tracking rows with position skew |
 | `GET /v1/crypto/history` | $0.25 | historical | Signal sample inventory + label coverage for backtests |
-| `GET /v1/hk/ccass` | $0.30 | after HK close | **Exclusive:** CCASS custody share changes by broker participant |
 | `GET /v1/hk/penny-anomaly` | $0.10 | 30 min | HK sub-HK$1 anomaly scores |
 | `GET /v1/us/options-expiry` | $0.25 | 60 min | Quality-gated near-expiry US options candidates |
 | `GET /v1/us/direction` | lite $0.005 · standard $0.02 · deep $0.05 | 30 min | US session directional verdict with key levels |
